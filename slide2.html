@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Slide 2</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg">
+
+  <audio autoplay loop>
+  <source src="music/radha.mp3" type="audio/mpeg">
+</audio>
+
+
+  <audio controls>
+  <source src="music/radha.mp3" type="audio/mpeg">
+</audio>
+
+
+
+<div class="card">
+  <img src="images/slide2.png" width="100%">
+  <p>💔   I don't know ningee ishta itho irlilvoo, 
+Ah insecurities ithuu, ivlge Nan jothe kuroke okay na athva Ella adjust madkoli hage idunu na???
+Adree.... Nan hatraa adjustment nalliiii iddid yavdadru situation itha?? Iruthe?? Nan jotheee haag irdee irok adreee iruuuu....🥹💋👸🎉 
+QUEEN 👑 ninuuu... atleast Nan jothe. I know nin kintaaa jaasti nin jotheee nane queen treatment enjoy madtirtiniii👀🤭😶‍🌫️ ad beere vishyaaa you're Princess ofcourse but I'm princess's babiiii🐥🍼 
+Ningeeee obleee babyyyy👻
+Vanduuuu I miss you.....Nan wish indaaa ninnuuu tappuskolokeeee saadyaneee illaaa
+ನಿಂಗೋಸ್ಕರ 🎁 ಕೊಂಡುಕೊಳ್ಳೋದು ಬೇರೇ ಸಮಯ...
+ಆದ್ರೆ.. ಜೊತೆಗೆ ನಿಂಗೆ ಕೊಡೋ 🎁 ಗೆ ನಾನೇ ಅಕಾರ ಕೊಡೋದು ಅಂದ್ರೇ ಎಷ್ಟು ಮಜಾ ಗೊತ್ತಾ 👻🫂🌷🪄
+Nam modala beeti, nam modala nagu, modala munisu ella store madi idoke idolle plan alva..vanduuu Nan ninna bereenee vyakthi agi nodbekuu.... Gothillaa agthyo ilvo nee hegidruu okay but ondu end anta iruthala elladaku??? Idyaaa???
+Nan modalne baddyyy nin jothe naa time spend nee nam maneg bandee, photos takondvi, tindvi, mathadidvi, Ella....ondondu nenpannuuu mariyok ishta illa adruu chur marthogide adjust madko🤭 </p>
+  <button onclick="next()">Next ➡</button>
+</div>
+
+<script>
+function next(){
+  window.location.href = "slide3.html";
+}
+</script>
+<div class="balloon" style="left:10%; animation-delay:0s;"></div>
+<div class="balloon" style="left:30%; animation-delay:3s;"></div>
+<div class="balloon" style="left:50%; animation-delay:6s;"></div>
+<div class="balloon" style="left:70%; animation-delay:2s;"></div>
+<div class="balloon" style="left:90%; animation-delay:5s;"></div>
+
+<!-- Doll Section -->
+<div class="doll-container">
+  <img src="images/slide2doll.jpg" class="doll" onclick="playVoice()" />
+  <p class="doll-text">hereeeee vanduuuuuuuuu 🎀 don't you want to here my voichhhhh…</p>
+</div>
+
+<audio id="voice">
+  <source src="voice/voice5.m4a" type="audio/mpeg">
+</audio>
+<script>
+function playVoice() {
+  document.getElementById("voice").play();
+}
+</script>
+</body>
+</html>

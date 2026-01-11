@@ -1,0 +1,157 @@
+/* Full screen background & body */
+body.bg {
+  margin: 0;
+  padding: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: auto;
+  font-family: 'Comic Sans MS', cursive;
+  background: linear-gradient(135deg, #ffd1f0, #d6c1ff);
+  position: relative;
+}
+
+/* Full screen images for slides */
+img.full-slide {
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;
+  display: block;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+}
+
+/* Card container centered */
+.card {
+  background: rgba(255,255,255,0.85);
+  width: 80%;
+  max-height: 100%;
+  max-width: 900px;
+  padding: 20px;
+  border-radius: 20px;
+  text-align: center;
+  position: relative;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 0 20px pink;
+  overflow-y: auto;
+  z-index: 5; /* Keep above background images */
+}
+
+/* Buttons styling */
+button {
+  display: block;
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+  border: none;
+  border-radius: 15px;
+  background: #ff7ac8;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  z-index: 20;
+  position: relative;
+  pointer-events: auto;
+}
+
+button:hover {
+  background: #81035b;
+}
+
+/* Doll image floating */
+.doll-container {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  text-align: center;
+  z-index: 15; /* On top of everything */
+}
+
+.doll {
+  width: 120px;
+  cursor: pointer;
+  animation: dollFloat 3s ease-in-out infinite;
+}
+
+.doll-text {
+  font-size: 14px;
+  color: #ff69b4;
+  font-family: 'Comic Sans MS', cursive;
+}
+
+@keyframes dollFloat {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+  100% { transform: translateY(0); }
+}
+
+/* Stars background floating */
+.stars {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1; /* Behind everything */
+  overflow: hidden;
+}
+
+.stars::before {
+  content: "✨✨✨✨✨✨✨";
+  position: absolute;
+  font-size: 30px;
+  animation: floatStars 6s infinite alternate;
+}
+
+@keyframes floatStars {
+  from { top: 10%; left: 10%; }
+  to { top: 80%; left: 70%; }
+}
+
+/* Balloons floating */
+.balloon {
+  position: fixed;
+  bottom: -100px;
+  width: 40px;
+  height: 60px;
+  background: #cc314b;
+  border-radius: 50%;
+  animation: floatBalloon 10s linear infinite;
+  opacity: 0.9;
+  z-index: 10;
+}
+
+.balloon::after {
+  content: '';
+  position: absolute;
+  width: 2px;
+  height: 30px;
+  background: #131111;
+  left: 50%;
+  top: 60px;
+}
+
+@keyframes floatBalloon {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(-120vh); }
+}
+
+/* Hearts falling */
+.heart {
+  position: fixed;
+  top: -20px;
+  color: rgb(202, 17, 147);
+  font-size: 18px;
+  animation: fallHeart 8s linear infinite;
+  opacity: 0.7;
+  pointer-events: none;
+  z-index: 5;
+}
+
+@keyframes fallHeart {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(120vh); }
+}

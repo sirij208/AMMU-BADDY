@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>For You 💖</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg">
+
+  <audio autoplay loop>
+  <source src="music/radha.mp3" type="audio/mpeg">
+</audio>
+
+
+<div class="stars"></div>
+
+<div class="card">
+  <img src="images/doll.jpg" class="doll">
+  <h2>💗 Cute Question 💗</h2>
+  <p>Who is the most special person today?</p>
+
+  <button onclick="wrong()">Someone else 😅</button>
+  <button onclick="correct()">Me 🙈</button>
+  <button onclick="wrong()">YOU 💖</button>
+</div>
+
+<script>
+function wrong(){
+  alert("Nooo 😜 Try again!");
+}
+
+function correct(){
+  window.location.href = "slide1.html";
+}
+</script>
+<div class="balloon" style="left:10%; animation-delay:0s;"></div>
+<div class="balloon" style="left:30%; animation-delay:3s;"></div>
+<div class="balloon" style="left:50%; animation-delay:6s;"></div>
+<div class="balloon" style="left:70%; animation-delay:2s;"></div>
+<div class="balloon" style="left:90%; animation-delay:5s;"></div>
+
+</body>
+</html>

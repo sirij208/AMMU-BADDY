@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>A Small Surprise 🎁</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg">
+
+  <audio autoplay loop>
+  <source src="music/radha.mp3" type="audio/mpeg">
+</audio>
+
+
+   <audio controls>
+  <source src="music/radha.mp3" type="audio/mpeg">
+</audio>
+
+
+<div class="stars"></div>
+
+<div class="card">
+  <h2>🎁 A Gift Is Waiting 🎁</h2>
+  <p>Tap the box 3 times to open it 💖</p>
+
+  <img src="images/gift.jpg" id="gift" width="160">
+  <p id="countText">Taps: 0</p>
+</div>
+
+
+<script>
+let count = 0;
+
+document.getElementById("gift").onclick = function(){
+  count++;
+  document.getElementById("countText").innerText = "Taps: " + count;
+
+  if(count === 3){
+    alert("Gift opened 💖");
+    window.location.href = "birthday.html";
+  }
+};
+</script>
+<div class="balloon" style="left:10%; animation-delay:0s;"></div>
+<div class="balloon" style="left:30%; animation-delay:3s;"></div>
+<div class="balloon" style="left:50%; animation-delay:6s;"></div>
+<div class="balloon" style="left:70%; animation-delay:2s;"></div>
+<div class="balloon" style="left:90%; animation-delay:5s;"></div>
+
+</body>
+</html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Happy Birthday 💖</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg">
+
+<audio autoplay loop>
+  <source src="music/radha.mp3" type="audio/mpeg">
+</audio>
+
+<div class="stars"></div>
+
+<div class="card">
+  <h1>🎂 HAPPIIIIII BADDYYYYYYY AMMUUUU 💖</h1>
+
+  <p>
+    Even when distance changed places,<br>
+    my heart never changed its place for you 🌷<br><br>
+     
+
+    ವಂದನ....<br>
+ನಿನ್ನ ಹೆಸರಿನ ಅರ್ಥ<br>
+ನಿನ್ನ ಲೋಕದ ಕಣ್ಣಿಗೆ ತಿಳಿದಿದೆಯೇ???<br>
+ಅವರರಿಯುವುದು ನಿನಗೆ ಬೇಡದಿರುವ ವಿಚಾರವೇ 
+ನಾನರಿಯೆ...<br>
+ಆದರೆ, ಅದೇ ಲೋಕವ ಕಣ್ಣಿಟ್ಟು ದಿಟ್ಟಿಸಲು, ಧನಿಯಿಟ್ಟು ಘರ್ಜಿಸಲು, ಎದೆಗೊಟ್ಟು ಸ್ಥಿರವಾಗಿ ನಿಂತು ಎದುರಿಸಲು 
+ಶಕ್ತಿ ಇರುವ ನನ್ನ ರಾಧೆ ನೀನು...<br>
+
+ನಿನ್ನ ಹೆಸರ ಅರ್ಥ ”ಆರಾಧನೆ” ಎಂದಳು ನಿನ್ನ ಪ್ರಯತ್ನದ ಜಯ ಬಯಸುವವಳು...<br> ನಿನ್ನ ಹಾದಿಗೆ ಪುಟ್ಟ ಬೆಳಕೆಂದು ಭಾವಿಸು....♥️<br>
+
+ನಿನ್ನ ಪ್ರತಿ ಎಷಸ್ಸಿನ ದಾರಿಗೆ ಪುಟ್ಟ ಬೆಳಕಾಗಲು ಬಯಸುವೆ..<br>
+ನಿನ್ನ ಪ್ರತೀ ಹೆಜ್ಜೆಗೂ ಸಾಂತ್ವಾನ ತುಂಬುವ ಬಾನ ಚಂದಿರನಗುವೆ..<br>
+ನಿನ್ನ ದಣಿದ ಮೈ– ಮನವನ್ನು ಮೃದು ಗೊಳಿಸಿ ಹೊಸಾ ಚೈತನ್ಯ ತುಂಬುವ ಹನಿ ಹನಿ ನೀರಾಗಿವೆ..<br>
+ನಿನ್ನ ಎತ್ತರಕ್ಕೇರಿಸುವ ಚಿಕ್ಕ ಏಣಿಯಾಗಲು ಬಯಸುವ <br>
+ನಿನ್ನಾಕೆ..💗<br>
+ಇದಾವುದರ ಅವಶ್ಯಕತೆ ನಿನಗಿಲ್ಲದಿದರೂ <br>
+ಮೌನದ ಕಣ್ಣೀರ ಒರೆಸುವ ಕೈಯಾಗಿವೆ...<br>
+Idanella beda<br>
+    You are special, you are loved,<br>
+    and you always will be 💕
+  </p>
+
+  <p>— From someone who always remembers you 🫶</p>
+
+  <div style="font-size:30px;">🎈🎉🌈💖🎂✨</div>
+</div>
+<div class="balloon" style="left:10%; animation-delay:0s;"></div>
+<div class="balloon" style="left:30%; animation-delay:3s;"></div>
+<div class="balloon" style="left:50%; animation-delay:6s;"></div>
+<div class="balloon" style="left:70%; animation-delay:2s;"></div>
+<div class="balloon" style="left:90%; animation-delay:5s;"></div>
+
+<script>
+for(let i=0; i<20; i++){
+  let heart = document.createElement("div");
+  heart.className = "heart";
+  heart.innerHTML = "💖";
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.animationDelay = Math.random() * 5 + "s";
+  document.body.appendChild(heart);
+}
+</script>
+<script>
+
+  
+function startFinalMoment() {
+  var box = document.getElementById("finalMoment");
+  box.style.display = "block";
+
+  var text = document.getElementById("finalText");
+  text.innerHTML = "";
+
+  var message = [
+    "After all the lights,",
+    "after all the colors,",
+    "after all the surprises,",
+    "",
+    "this is my truth —",
+    "you matter to me.",
+    "",
+    "Always."
+  ];
+
+  var i = 0;
+
+  function showLine() {
+    if (i < message.length) {
+      text.innerHTML += message[i] + "<br>";
+      i++;
+      setTimeout(showLine, 600);
+    }
+  }
+
+  showLine();
+}
+</script>
+</body>
+<div id="finalMoment">
+  <p id="finalText"></p>
+</div>
+
+<audio id="finalVoice">
+  <source src="voice/voice2.m4a" type="audio/mpeg">
+</audio>
+</html>
